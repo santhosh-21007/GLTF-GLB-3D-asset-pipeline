@@ -1,0 +1,43 @@
+{
+  "report_id": "REP-bb6d4463",
+  "generated_at": "2026-09-12T04:18:47.556337+00:00",
+  "asset_information": {
+    "id": "bb6d4463-2ac8-4ee2-bc0d-78966f0e05d3",
+    "filename": "building.glb",
+    "format": "GLB",
+    "upload_date": "2026-09-12T04:18:02.847087",
+    "status": "OPTIMIZED"
+  },
+  "original_statistics": {
+    "file_size_bytes": 46608,
+    "file_size_formatted": "45.52 KB",
+    "meshes": 1,
+    "vertices": 1296,
+    "triangles": 648,
+    "polygons": 648,
+    "materials": 1,
+    "textures": 0,
+    "animations": 0,
+    "nodes": 1
+  },
+  "optimized_statistics": {
+    "file_size_bytes": 3768,
+    "file_size_formatted": "3.68 KB",
+    "meshes": 1,
+    "vertices": 1296,
+    "triangles": 648,
+    "polygons": 648,
+    "materials": 1,
+    "textures": 0
+  },
+  "optimization_results": {
+    "size_reduction_percentage": 91.92,
+    "bytes_saved": 42840,
+    "bytes_saved_formatted": "41.84 KB",
+    "polygon_reduction_percentage": 0.0,
+    "processing_time_seconds": 44.57,
+    "compression_method": "Google Draco, Mesh Weld & Dedup",
+    "validation_result": "VALID"
+  },
+  "final_status": "OPTIMIZATION SUCCESSFUL"
+}

@@ -1,0 +1,43 @@
+{
+  "report_id": "REP-c727c34c",
+  "generated_at": "2026-09-16T08:16:04.684135+00:00",
+  "asset_information": {
+    "id": "c727c34c-7102-4f65-b30e-e4b402081432",
+    "filename": "ElectricBox01_Art.glb",
+    "format": "GLB",
+    "upload_date": "2026-09-16T08:15:45.551279",
+    "status": "OPTIMIZED"
+  },
+  "original_statistics": {
+    "file_size_bytes": 643784,
+    "file_size_formatted": "628.70 KB",
+    "meshes": 2,
+    "vertices": 148,
+    "triangles": 78,
+    "polygons": 78,
+    "materials": 1,
+    "textures": 2,
+    "animations": 0,
+    "nodes": 2
+  },
+  "optimized_statistics": {
+    "file_size_bytes": 656360,
+    "file_size_formatted": "640.98 KB",
+    "meshes": 1,
+    "vertices": 148,
+    "triangles": 78,
+    "polygons": 78,
+    "materials": 1,
+    "textures": 2
+  },
+  "optimization_results": {
+    "size_reduction_percentage": 0.0,
+    "bytes_saved": 0,
+    "bytes_saved_formatted": "0 B",
+    "polygon_reduction_percentage": 0.0,
+    "processing_time_seconds": 11.62,
+    "compression_method": "Google Draco, Mesh Weld & Dedup",
+    "validation_result": "VALID"
+  },
+  "final_status": "OPTIMIZATION SUCCESSFUL"
+}

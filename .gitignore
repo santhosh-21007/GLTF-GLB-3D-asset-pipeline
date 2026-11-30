@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+dist-ssr/
+*.local
+
+# Application dynamic storage (keep directory structure with .gitkeep)
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/optimized/*
+!backend/optimized/.gitkeep
+backend/reports/*
+!backend/reports/.gitkeep
+backend/assets.db
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.env

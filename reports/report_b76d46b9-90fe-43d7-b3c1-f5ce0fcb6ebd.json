@@ -1,0 +1,43 @@
+{
+  "report_id": "REP-b76d46b9",
+  "generated_at": "2026-09-16T06:08:50.321821+00:00",
+  "asset_information": {
+    "id": "b76d46b9-90fe-43d7-b3c1-f5ce0fcb6ebd",
+    "filename": "Pattern_Cube.glb",
+    "format": "GLB",
+    "upload_date": "2026-09-16T06:07:39.912656",
+    "status": "OPTIMIZED"
+  },
+  "original_statistics": {
+    "file_size_bytes": 139912,
+    "file_size_formatted": "136.63 KB",
+    "meshes": 1,
+    "vertices": 601,
+    "triangles": 438,
+    "polygons": 438,
+    "materials": 2,
+    "textures": 1,
+    "animations": 0,
+    "nodes": 1
+  },
+  "optimized_statistics": {
+    "file_size_bytes": 130408,
+    "file_size_formatted": "127.35 KB",
+    "meshes": 1,
+    "vertices": 456,
+    "triangles": 438,
+    "polygons": 438,
+    "materials": 2,
+    "textures": 1
+  },
+  "optimization_results": {
+    "size_reduction_percentage": 6.79,
+    "bytes_saved": 9504,
+    "bytes_saved_formatted": "9.28 KB",
+    "polygon_reduction_percentage": 24.13,
+    "processing_time_seconds": 12.06,
+    "compression_method": "Google Draco, Mesh Weld & Dedup",
+    "validation_result": "VALID"
+  },
+  "final_status": "OPTIMIZATION SUCCESSFUL"
+}

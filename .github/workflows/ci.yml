@@ -1,0 +1,79 @@
+name: GLTF/GLB 3D Pipeline & DevOps CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  backend-ci:
+    name: Backend Test & Lint
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install Node.js for glTF-Transform CLI
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install glTF-Transform CLI
+        run: |
+          npm install -g @gltf-transform/cli
+
+      - name: Install Backend Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r backend/requirements.txt
+
+      - name: Generate Sample 3D Test Assets
+        run: |
+          python sample-assets/generate_sample.py
+          python sample-assets/generate_building.py
+
+      - name: Check Python Syntax
+        run: |
+          python -m py_compile backend/app/main.py backend/app/services/*.py backend/app/api/*.py
+
+      - name: Run Backend Tests
+        run: |
+          cd backend
+          python -m pytest ../tests/backend/test_pipeline.py -v
+
+  frontend-ci:
+    name: Frontend Build & Verification
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: frontend/package.json
+
+      - name: Install Frontend Dependencies
+        working-directory: frontend
+        run: |
+          npm install --legacy-peer-deps
+
+      - name: Build Frontend Production Artifact
+        working-directory: frontend
+        run: |
+          npm run build
+
+      - name: Archive Production Bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: frontend-dist
+          path: frontend/dist/
